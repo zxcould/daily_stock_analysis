@@ -345,6 +345,8 @@ LITELLM_MODEL=openai/deepseek-chat
 
 **可选密码保护**：在 `.env` 中设置 `ADMIN_AUTH_ENABLED=true` 可启用 Web 登录，首次访问在网页设置初始密码，保护 Settings 中的 API 密钥等敏感配置。系统设置现支持运行时开启或关闭认证；关闭认证不会删除已保存密码，后续可直接重新启用。认证开启时，`POST /api/v1/auth/logout` 也需要有效会话；如果会话已经过期，前端会直接回到登录页。详见 [完整指南](docs/full-guide.md)。
 
+**Craft 文档搜索**：侧边栏「Craft」页可连接 Craft MCP（`CRAFT_MCP_URL`）做关键词搜索，并在配置嵌入 API 后做块级语义检索；详见 [docs/craft-search.md](docs/craft-search.md)。
+
 ### 智能导入
 
 在 **设置 → 基础设置** 中找到「智能导入」区块，支持三种方式添加自选股：
